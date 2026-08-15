@@ -1,6 +1,6 @@
 # rooted-engine
 
-# 🌿 Rooted: Urban Ecology Engine
+# Rooted: Urban Ecology Engine
 
 **Rooted** is an interactive, browser-based simulation that bridges the gap between graph theory, procedural generation, and urban sociology. 
 
