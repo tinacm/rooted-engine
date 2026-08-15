@@ -15,14 +15,14 @@ The simulation is broken down into three interactive phases, alongside ambient d
 3. **Growing the Forest:** Click **Grow Forest** to trigger a procedural generation pass. Green tiles will organically spread, and dark green trees will spawn in dense areas, simulating ecological succession.
 4. **Interactive Wildlife:** Click the dark background outside the game grid to spawn glowing fireflies that scatter when your mouse gets near. Grow enough trees, and a local cat might spawn to chase your cursor.
 
-## 🧮 System Architecture & Algorithms
+## System Architecture & Algorithms
 
 Rooted takes rigorous algorithmic concepts and applies them to human-centric urban planning:
 
 * **Minimum Spanning Tree (Kruskal's Algorithm):** Used for the "Route Network" function. It relies on a Disjoint-Set (Union-Find) data structure to greedily select the shortest edges without forming cycles. This ensures the ecosystem is fully connected with the absolute minimum infrastructural footprint, running in **O(E log V)** time.
 * **Cellular Automata:** The "Grow Forest" simulation uses a modified Conway's Game of Life rule-set. The grid checks the Moore neighborhood of each tile in **O(N²)** time. Grass spreads if it has 3+ neighboring grass tiles; trees spawn in dense grass clusters (5+ neighbors), mirroring natural plant growth patterns.
 
-## 🛠 Tech Stack
+## Tech Stack
 * **Language:** Vanilla JavaScript (ES6+)
 * **Rendering:** HTML5 Canvas API
 * **Styling:** Custom CSS with a Stardew Valley-inspired pixel art aesthetic
